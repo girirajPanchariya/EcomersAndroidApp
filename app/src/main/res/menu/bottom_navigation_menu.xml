@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/favoritesFragment"
+        android:icon="@drawable/favorite_svgrepo_com"
+        android:title="Favorites" />
+
+    <item
+        android:id="@+id/uploadProductFragment"
+        android:icon="@drawable/add_square_svgrepo_com"
+        android:title="Upload" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/person_svgrepo_com"
+        android:title="Profile" />
+
+</menu>
